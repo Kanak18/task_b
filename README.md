@@ -4,10 +4,31 @@ A reusable Laravel package for managing user-level discounts with deterministic 
 
 ## Installation
 
-Install via Composer:
-
+### Via Packagist (if published)
 ```bash
 composer require taskb/user-discounts
+```
+
+### Via Git Repository
+If the package is hosted on a Git repository (e.g., GitHub), add it to your `composer.json`:
+
+```json
+{
+    "repositories": [
+        {
+            "type": "vcs",
+            "url": "https://github.com/yourusername/user-discounts"
+        }
+    ],
+    "require": {
+        "taskb/user-discounts": "dev-main"
+    }
+}
+```
+
+Then run:
+```bash
+composer install
 ```
 
 Publish the configuration and migrations:
